@@ -1,0 +1,58 @@
+schema: '2.0'
+stages:
+  extract:
+    cmd: python extract.py
+    deps:
+    - path: extract.py
+      hash: md5
+      md5: 92ead4e35639c59d01d775e7c1d993f1
+      size: 593
+    outs:
+    - path: ../data/build/build_data.csv
+      hash: md5
+      md5: 76b59273d0299abed8db535bd7105098
+      size: 92795300
+    - path: ../data/live/live_data.csv
+      hash: md5
+      md5: e741c275e2e79f2f0d157de4bf5137e7
+      size: 10317279
+  process:
+    cmd: python process.py
+    deps:
+    - path: process.py
+      hash: md5
+      md5: 87fc337ee18c02b0ca93292fe589ea3b
+      size: 715
+    outs:
+    - path: ../data/processed/processed_data.csv
+      hash: md5
+      md5: e30af229ed3b4b9f7fd99bd147decd15
+      size: 97913327
+  create_features:
+    cmd: python create_features.py
+    deps:
+    - path: create_features.py
+      hash: md5
+      md5: 49394e40b62f35dbd15a264e3f5f4fa9
+      size: 1658
+    outs:
+    - path: ../data/featured/featured_data.csv
+      hash: md5
+      md5: a24f1e8fcbf02bf80d43777b78d0d275
+      size: 75965855
+  split_data:
+    cmd: python split_data.py
+    deps:
+    - path: split_data.py
+      hash: md5
+      md5: d1cf454521e3fa5b39e5ef79f7557e86
+      size: 773
+    outs:
+    - path: ../data/test/testing_data.csv
+      hash: md5
+      md5: f7e6591a9a30219fea5be8e7526bf9e8
+      size: 16882688
+    - path: ../data/training/training_data.csv
+      hash: md5
+      md5: 544760f488b43382a8e9b76b1ba1cc08
+      size: 59083808

@@ -72,3 +72,15 @@ stages:
       hash: md5
       md5: 60ebc9c5ee64a998b8c792e5ef03d6c0
       size: 2379
+  evaluate:
+    cmd: python evaluate.py
+    deps:
+    - path: evaluate.py
+      hash: md5
+      md5: 50fda095d9f4547125d50cbafaf779ef
+      size: 3087
+    outs:
+    - path: ./src/metrics.json
+      hash: md5
+      md5: 496f62a86fbf5469dea2ed66edc8390d
+      size: 630

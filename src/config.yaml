@@ -1,0 +1,28 @@
+# Configuration file for the project
+version: 1.0
+database:
+  url: C:\ss_pro\CapstoneProjects\db\regression.db
+  table: Insurance_Prediction
+raw_data_size:
+  build_size: 900000
+  eval_size: 100000
+files:
+  build_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\build\build_data.csv
+  live_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\live\live_data.csv
+  featured_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\featured\featured_data.csv
+  training_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\training\training_data.csv
+  testing_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\test\testing_data.csv
+  processed_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\processed\processed_data.csv
+scaler:
+  type: 1
+  path: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\scaler\scaler.pkl
+split:
+  train_size: 700000
+  test_size: 200000
+  random_state: 42
+grid_search:
+  cv: 5
+model:
+  path: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\model\insurance_premium_predictor.pkl
+metrics:
+  path: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\src\metrics.json

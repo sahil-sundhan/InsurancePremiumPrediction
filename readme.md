@@ -54,7 +54,10 @@ A DVC pipeline has been created to reproduce the model and results. The pipeline
 To run the pipeline, you will need to install the following dependencies given in requirements.txt file:
 > pip install -r requirements.txt
 
-Read the src/config.yaml file and change the following paths according to your project structure.
+**Project Configuration**
+
+Open the src/config.yaml file and change the following paths according to your project structure.
+**NOTE** These files are being tracked by DVC, please ensure all these files are saved in different folders.
 
 database:
   url: C:\ss_pro\CapstoneProjects\db\regression.db

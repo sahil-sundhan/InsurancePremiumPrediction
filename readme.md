@@ -1,5 +1,3 @@
-Here's a sample README file for your project:
-
 **Insurance Premium Prediction**
 
 This project aims to predict health insurance premiums for individuals in the United States. The model uses a Random Forest Regressor to predict the continuous value of the insurance premium based on a set of input features.

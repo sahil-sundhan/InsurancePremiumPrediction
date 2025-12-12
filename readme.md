@@ -54,11 +54,36 @@ A DVC pipeline has been created to reproduce the model and results. The pipeline
 To run the pipeline, you will need to install the following dependencies given in requirements.txt file:
 > pip install -r requirements.txt
 
+Read the src/config.yaml file and change the following paths according to your project structure.
+
+database:
+  url: C:\ss_pro\CapstoneProjects\db\regression.db
+
+files:
+  build_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\build\build_data.csv
+  live_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\live\live_data.csv
+  featured_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\featured\featured_data.csv
+  training_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\training\training_data.csv
+  testing_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\test\testing_data.csv
+  processed_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\processed\processed_data.csv
+  predictions: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\predictions\predictions.csv
+
+scaler:
+  path: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\scaler\scaler.pkl
+
+model:
+  path: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\model\insurance_premium_predictor.pkl
+
+metrics:
+  path: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\src\metrics.json
+
+
 **Usage**
 
 To run the pipeline, navigate to the project directory and run the following command:
 
 > dvc repro
+
 
 This will reproduce the model and results.
 

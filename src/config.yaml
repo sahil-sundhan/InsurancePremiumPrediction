@@ -13,6 +13,7 @@ files:
   training_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\training\training_data.csv
   testing_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\test\testing_data.csv
   processed_data: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\processed\processed_data.csv
+  predictions: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\data\predictions\predictions.csv
 scaler:
   type: 1
   path: C:\ss_pro\CapstoneProjects\InsurancePremiumPrediction\scaler\scaler.pkl

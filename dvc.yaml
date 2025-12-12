@@ -36,9 +36,17 @@ stages:
     outs:
       - ./model/insurance_premium_predictor.pkl
       - ./scaler/scaler.pkl
+  
   evaluate:
     cmd: python evaluate.py
     deps:
       - evaluate.py
     outs:
       - ./src/metrics.json
+  
+  live:
+    cmd: python predict.py
+    deps:
+      - predict.py
+    outs:
+      - ./data/predictions/predictions.csv

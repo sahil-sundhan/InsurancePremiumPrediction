@@ -82,19 +82,11 @@ stages:
     outs:
     - path: ./src/metrics.json
       hash: md5
-      md5: 496f62a86fbf5469dea2ed66edc8390d
-      size: 630
+      md5: 2dcc9ba72a018c76603beb26cf1a47ff
+      size: 1025
   live:
     cmd: python predict.py
     deps:
-    - path: ./model/insurance_premium_predictor.pkl
-      hash: md5
-      md5: a28e0005c3e2f3327bf926103668a067
-      size: 14749892
-    - path: ./scaler/scaler.pkl
-      hash: md5
-      md5: 60ebc9c5ee64a998b8c792e5ef03d6c0
-      size: 2379
     - path: predict.py
       hash: md5
       md5: d0400ad752e19a83271a3381a7b6f1b7
